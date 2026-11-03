@@ -43,3 +43,7 @@ A partir de esta base se pueden crear algoritmos que trabajan con la entrada y s
 Esto se puede modificar de distintas maneras. Por ejemplo, agregando más librerías con más funciones que se requieran; como string, vector, math, entre otras; o bien, eliminando el atajo para el prefijo std::, si así se prefiere. El comando return puede ser omitido (lo cual hace que devuelva 0 por defecto) o hacer que devuelva un número diferente a 0.
 
 La única parte que debe escribirse forzosamente es la función principal, ya que sin ella, C++ no tiene un punto por donde comenzar a ejecutarse.
+
+### Video explicando estructura de C++
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/uL-RMbo_NmI?si=vvCS2SW_vQxBnpjQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

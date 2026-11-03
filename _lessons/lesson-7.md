@@ -41,11 +41,12 @@ int main(){
 }
 ```
 
+
+Para repetir mientras algo no sea verdadero, se agrega un signo de exclamación, por ejemplo: `while(!adolescente)`.
+
 ### Video explicando el bucle while
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/8MrFhVCKM0s?si=RtcOdjhDHo1uSJZj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-Para repetir mientras algo no sea verdadero, se agrega un signo de exclamación, por ejemplo: `while(!adolescente)`.
 
 ### `do while`
 
@@ -75,10 +76,6 @@ Las variables declaradas en el contador, la condición y la modificación no pue
 
 Un ejemplo de código que puede crearse con un bucle `for` es mostrar los números del 1 al 100:
 
-### Video explicando el bucle for
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/U6hCXAYTjYw?si=EHlM6KXVHcvFInlW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
 ```cpp
 #include <iostream>
 using namespace std;
@@ -100,6 +97,10 @@ int main(){
     }
 }
 ```
+
+### Video explicando el bucle for
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/U6hCXAYTjYw?si=EHlM6KXVHcvFInlW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### `continue` y `break`
 

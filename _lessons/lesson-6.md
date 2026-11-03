@@ -157,6 +157,11 @@ Y también es posible checar para cualquier otro residuo.
 Si quisieras aprender más sobre el módulo, checa este artículo sobre la aritmética modular:
 
 [Artículo](https://es.wikipedia.org/wiki/Aritm%C3%A9tica_modular)
+
+### Video explicando condicionales
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dXBmlFno3R8?si=8UvK03Jm5ywhNWyU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ### Switches
 
 Un `switch` es una estructura condicional que evalúa una variable entre un conjunto de posibles valores, similar a una cadena de `else if`, con la ventaja de ser fácil de escribir.
