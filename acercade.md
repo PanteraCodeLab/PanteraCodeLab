@@ -12,4 +12,4 @@ La página fue creada durante el mes de agosto de 2026 por dos estudiantes del p
 
 ¡Esperemos que les sea de ayuda!
 
-*Última edición: 22 de octubre de 2026*
+*Última edición: 3 de noviembre de 2026*
