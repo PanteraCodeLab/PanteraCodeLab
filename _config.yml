@@ -5,6 +5,11 @@ collections:
     output: true
   resources:
     output: true
+  challenges:
+    output: true
 exclude:
   - index.html
   - html
+  
+kramdown:
+  math_engine: null

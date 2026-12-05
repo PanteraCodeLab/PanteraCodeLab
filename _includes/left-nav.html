@@ -53,6 +53,23 @@
 
         </li>
 
+        <li class="subnav">
+             <button class="subnavbtn" onclick="toggleDropdown(this)">
+                <strong>CB28 Coding Challenge</strong>
+                <span>⌄</span>
+            </button>
+            <div class="subnav-content">
+                {% assign ordered_challenges = site.challenges | sort: "order" %}
+                {% for challenge in ordered_challenges %}
+                    <a href="{{ challenge.url | relative_url }}">
+                        {{ challenge.title }}
+                    </a>
+
+                {% endfor %}
+
+            </div>
+        </li>
+
 
 
         <li class="subnav">
